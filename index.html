@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 class="title">💌 จดหมายถึงคนอ้วน 💌</h1>
+
+        <!-- ซองจดหมาย -->
+        <div class="envelope" id="envelope">
+
+    <div class="envelope-body"></div>
+
+    <div class="letter-preview">
+
+        <div class="heart">💗</div>
+
+        <p>คลิกเพื่อเปิดจดหมาย</p>
+
+    </div>
+</div>
+
+    </div>
+
+    <!-- หน้าจดหมาย -->
+    <div class="overlay" id="letterPage">
+
+        <div class="letter-box">
+
+            <div id="letterContent">
+
+                <h2>ถึงไออ้วน ❤️</h2>
+
+                <p id="message"></p>
+
+                <button id="nextBtn">
+                    ตอบคำถาม ❤️
+                </button>
+
+            </div>
+
+            <div id="questionPage">
+
+                <h2>❤️</h2>
+
+                <h1>เป็นแฟนกับเราได้ไหม</h1>
+
+                <div class="btn-group">
+
+                    <button id="yesBtn">
+                        ❤️ ได้สิ
+                    </button>
+
+                    <button id="noBtn">
+                        😊 ขอเป็นเพื่อนดีกว่า
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div id="resultPage">
+
+                <h2 id="resultTitle"></h2>
+
+                <p id="resultText"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<script>
+emailjs.init({
+    publicKey: "KbYG7bbDFeXPDuxW_"
+});
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
